@@ -5,6 +5,16 @@
 2) We used [Artec Spider](https://www.artec3d.com/portable-3d-scanners/artec-spider) scanner for most of our models; this scanners is a good choice for relatively small objects, although larger objects may require a different scanner. **It is very important** to accurately capture the shape and locations of motion capture markers!
 3) *evimo* supports both pointcloud and meshed scans. Note that with no meshing there will be visible 'holes' during data generation. You can use [meshlab](https://www.meshlab.net/) or similar software to mesh pointclouds if the scanning software does not have this feature.
 
+The meshed scan with markers clearly visible:
+
+<img src="https://github.com/better-flow/evimo/blob/master/docs/wiki_img/scan.png" width="500"/>
+
+
+Markers cut out of the scan (all 3 separate scans are visualized together):
+
+<img src="https://github.com/better-flow/evimo/blob/master/docs/wiki_img/markers.png" width="500"/>
+
+
 #### Create configuration files
 1) In [objects](https://github.com/better-flow/evimo/tree/master/evimo/objects) folder create a subfolder with the desired object name; this name will only be needed when running the tool later on, it will not be propagated to ground truth.
 2) The coordinates of at least 3 motion capture markers (within the scan) need to be supplied to *evimo*; we use a very primitive process to do that:
