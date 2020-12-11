@@ -4,7 +4,7 @@ The ground truth is available in 2 formats:
  1. `.npz` format: ground truth is saved as a single `.npz`, which is convenient to use in Python.
  2. Text file format: ground truth and recording is saved in the form of `.png` images and `.txt` files.
 
-We strongly suggest using the [pydvs sample](https://github.com/better-flow/pydvs/blob/bdff8de0c3c7df24d3143154b415091d88a1e4c2/samples/evimo-gen.py) as a prototype for manipulating with the data (in both formats). This is the script which converts the raw text format (the output of the [C++ pipeline](https://github.com/better-flow/evimo/wiki/Ground-Truth-Generation)) to `.npz`. The script also performs typical manipulations with the data, such as plotting the trajectories, generating event slices and overlaying mask on the top of camera frames or event slices.
+We strongly suggest using the [pydvs sample](https://github.com/better-flow/pydvs/blob/bdff8de0c3c7df24d3143154b415091d88a1e4c2/samples/evimo-gen.py) as a prototype for manipulating the data (in both formats). This is the script which converts the raw text format (the output of the [C++ pipeline](https://github.com/better-flow/evimo/wiki/Ground-Truth-Generation)) to `.npz`. The script also performs typical manipulations with the data, such as plotting the trajectories, generating event slices and overlaying mask on the top of camera frames or event slices.
 
 #### Npz file format
 This format consists of a single `.npz` file:
