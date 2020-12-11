@@ -1,7 +1,7 @@
 ### Calibration Tools
 The calibration tools are designed to calibrate (intrinsically and extrinsically) a *single* camera and Vicon. We use two tools to perform calibration: the *collect* tool, which allows to collect a small amount of frames for a complete (but not always the most accurate) calibration, and *refine* tool for calibration refinement, given the initial calibration is provided. We run the *refine* tool before every data collection, while the *collect* tool has only been used once.
 
-#### refine tool
+### refine tool
 The code for the tool is located [here](https://github.com/better-flow/evimo/blob/9acbcc71aeb84bc720d689247dd3f075ac59b465/evimo/calib/refine_calibration.cpp#L1134). A typical use-case:
 ```
 rosrun evimo refine _conf:=./evimo2/calib_112420/samsung_mono.cfg
@@ -58,7 +58,7 @@ In addition, the tool will plot the statistics on the data:
 Top row: input (estimate *after* initial calibration / before outlier removal); left: all x points, right: all y points. Middle row: same as top, but after the final refinement step (if you would like to generate a similar plot *before* the calibration, change `false` to `true` [here](https://github.com/better-flow/evimo/blob/9acbcc71aeb84bc720d689247dd3f075ac59b465/evimo/calib/refine_calibration.cpp#L1232)). Bottom left: distribution of depth across all recordings. Bottom right: distribution of x-y points projected on the camera plane.
 
 
-#### collect tool
+### collect tool
 ```
 roslaunch evimo collect.launch config:=~/config.txt output_dir:=/tmp/collect
 ```
