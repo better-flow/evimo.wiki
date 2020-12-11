@@ -2,7 +2,7 @@
 
 1. The code was tested on Ubuntu 18.04 and 20.04 and consists of multiple tools for visualization, calibration and ground truth generation.
 
-2. While the released dataset is self-contained, in order to generate ground truth from raw `.bag` recordings you will need ROS installed on your system
+2. While the released dataset is self-contained, in order to generate ground truth from raw `.bag` recordings you will need ROS installed on your system:
   - [ROS Noetic installation](http://wiki.ros.org/noetic/Installation/Ubuntu "Read this to install ROS on your system")
   - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials "This is a set of brief ROS tutorials")
   - Overall setup is similar to our [better-flow](https://github.com/better-flow/better-flow) project; you might be able to follow the instructions from the project page.
