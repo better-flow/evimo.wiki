@@ -1,4 +1,4 @@
-### Calibration Tool
+### Calibration Tools
 The calibration tools are designed to calibrate (intrinsically and extrinsically) a *single* camera and Vicon. We use two tools to perform calibration: the *collect* tool, which allows to collect a small amount of frames for a complete (but not always the most accurate) calibration, and *refine* tool for calibration refinement, given the initial calibration is provided. We run the *refine* tool before every data collection, while the *collect* tool has only been used once.
 
 #### refine tool
@@ -60,20 +60,29 @@ Top row: input (estimate *after* initial calibration / before outlier removal); 
 
 #### collect tool
 ```
-roslaunch evimo collect.launch output_dir:=/tmp/collect
+roslaunch evimo collect.launch config:=~/config.txt output_dir:=/tmp/collect
 ```
+
+<img src="https://github.com/better-flow/evimo/blob/master/docs/wiki_img/collect_tool.png" width="1000" />
+
 
 ```
 rig_0:   vicon   /vicon/dvs_rig
 wand:    vicon   /vicon/Wand
 
-flea3_7:         rgb     /flea3/image_color/compressed
-left_camera:     event   /prophesee/left/cd_events_buffer
-right_camera:    event   /prophesee/right/cd_events_buffer
-samsung_mono:    event   /samsung/camera/events
+cam_0:    rgb     /flea3/image_color/compressed
+cam_1:    event   /prophesee/left/cd_events_buffer
+cam_2:    event   /prophesee/right/cd_events_buffer
+cam_3:    event   /samsung/camera/events
 ```
+
+<img src="https://github.com/better-flow/evimo/blob/master/docs/wiki_img/collect_out.png" width="1000" />
+
 
 
 ```
 evimo/evimo/calib$ ./wand_calib.py /home/ncos/ooo/EVIMO2/recording_day_0/calib/samsung_00/ /home/ncos/ooo/EVIMO2/recording_day_0/calib/samsung_01/ /home/ncos/ooo/EVIMO2/recording_day_0/calib/samsung_02/ /home/ncos/ooo/EVIMO2/recording_day_0/calib/samsung_03/ /home/ncos/ooo/EVIMO2/recording_day_0/calib/samsung_04/ -c cam_3
 ```
+
+<img src="https://github.com/better-flow/evimo/blob/master/docs/wiki_img/collect_result.png" width="1000" />
+
