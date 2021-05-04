@@ -26,7 +26,7 @@ Example output: `Coefficients: (x, y, z):15.7866 -10.6652 2.4729`
 3) In [objects/toy_00](https://github.com/better-flow/evimo/tree/master/evimo/objects/toy_00) (Here we will use 'toy_00' as an example object name) create two files: `config.txt` and `settings.txt`
 
 #### config.txt ([example](https://github.com/better-flow/evimo/blob/master/evimo/objects/toy_00/config.txt))
-Each line should contain 4 numbers separated by a whitespace: `1 15.7866 -10.6652 2.4729`; the first number is the marker id *registered with the motion capture system*. She other 3 are the marker center coordinates acquired during the previous step. There should be at least 3 lines (for 3 markers) but there can be any number - the *evimo* will compute the least squares fit between the marker coordinates reported by the motion capture system during data recording and the configuration in this file. The marker ids do not have to be in order or sequential.
+Each line should contain 4 numbers separated by a whitespace: `1 15.7866 -10.6652 2.4729`; the first number is the marker id *registered with the motion capture system*. The other 3 are the marker center coordinates acquired during the previous step. There should be at least 3 lines (for 3 markers) but there can be any number - the *evimo* will compute the least squares fit between the marker coordinates reported by the motion capture system during data recording and the configuration in this file. The marker ids do not have to be in order or sequential.
 
 #### settings.txt ([example](https://github.com/better-flow/evimo/blob/master/evimo/objects/toy_00/settings.txt))
 Should have 5 lines of format `key: value`:
