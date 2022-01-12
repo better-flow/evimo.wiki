@@ -32,7 +32,7 @@ In addition, the tool accepts several parameters (we recommend sticking with the
 - `_folder:=<string>` - the path to the [dataset configuration folder](https://github.com/better-flow/evimo/wiki/Dataset-Configuration-Folder). By default, the `evimo/evimo/config/` is used. This provides an initial guess for intrinsics and extrinsics of the camera, as well as camera ROS topic.
 - `_wand_topic:=<string>` - a ROS topic of Vicon calibration wand; by default `/vicon/Wand`.
 - `_e_slice_width:=<float>` - for event cameras, width of event slice (in seconds) to use to generate an image and later detect the Wand. Large values can cause motion blur if Wand was moved fast, small values will cause detection to be less reliable. By default `0.02`.
-- `_e_fps:=<float>` - frequancy at which to generate 'frames' for event cameras. by default `2.0 / e_slice_width`.
+- `_e_fps:=<float>` - frequency at which to generate 'frames' for event cameras. by default `2.0 / e_slice_width`.
 - `_tracker_max_pps:=<float>` - maximum allowed 'pixel-per-second' speed of a matched blob on adjacent frames; essentially a threshold on distance between blobs on adjacent frames (normalized by framerate) to be considered the same blob. By default `1000 * std::max(res_y, res_x) / 640.0`.
 - `_tracker_min_len:=<float>` - the smallest length of track for a tracked blob to be considered a 'reliable' track. Default is `0.3`.
 
